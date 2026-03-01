@@ -1,0 +1,1 @@
+# dtm-natijalari-abbos-2026
